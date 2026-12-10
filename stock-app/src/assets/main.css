@@ -1,0 +1,49 @@
+
+:root {
+  color-scheme: light;
+  font-family: 'IBM Plex Sans Thai', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+  background: #f5f7fa;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  display: block;
+}
+
+#app {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+::selection {
+  background: #dcebe0;
+  color: #294b39;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f3f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5cd;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9eafa2;
+}
